@@ -1,4 +1,4 @@
-# ✨ Random Quote Generator — CodeAlpha Internship Task 2
+# ✨ Random Quote Generator 
 
 A beautiful and minimal Flutter app that displays random motivational quotes with smooth fade animations, favorites, and copy features.
 
@@ -33,9 +33,6 @@ flutter run
 **Eman Fatima**
 - 🔗 [LinkedIn](https://www.linkedin.com/in/eman-fatima-251062402/)
 - 🐙 [GitHub](https://github.com/emanfatima3456-wq)
-
-## 🏢 Internship
-This project was built as part of the **CodeAlpha App Development Internship**.
 ## 📸 Screenshots
 <img width="199" height="359" alt="quote genertor 1" src="https://github.com/user-attachments/assets/404e0e2d-f81b-4b07-867c-0a9c7286320d" />
 
